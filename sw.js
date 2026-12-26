@@ -1,8 +1,7 @@
 // Service worker: يخزّن ملفات التطبيق عشان يشتغل بدون إنترنت.
 // ما فيه أي طلب يطلع للشبكة إلا لتحميل الملفات أول مرة.
-const CACHE = 'password-generator-v1';
+const CACHE = 'password-generator-v2';
 const ASSETS = [
-  './',
   './password-generator.html',
   './manifest.json',
   './icon-192.png',
