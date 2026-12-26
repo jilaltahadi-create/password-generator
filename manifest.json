@@ -1,0 +1,24 @@
+{
+  "name": "مولّد كلمات المرور",
+  "short_name": "كلمات المرور",
+  "description": "مولّد كلمات مرور قوية يشتغل محلياً بدون إنترنت وبدون تتبع",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./password-generator.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f9",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
